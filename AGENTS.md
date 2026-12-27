@@ -1,0 +1,29 @@
+# clone-tabnews-ia
+
+Clone do [TabNews](https://www.tabnews.com.br), projeto prático do [curso.dev](https://curso.dev), desenvolvido com a ajuda de agentes de IA.
+
+O TabNews é uma plataforma de conteúdo sobre programação e tecnologia, com publicações, comentários encadeados e votos (TabCoins).
+
+## Stack
+
+- Next.js (App Router) e React
+- JavaScript, sem TypeScript
+- CSS global puro
+- npm
+
+## Comandos
+
+```bash
+npm install                     # instala as dependências
+npm run dev -- -H 127.0.0.1     # desenvolvimento em http://localhost:3000, só nesta máquina
+npm run build                   # build de produção
+npm run start -- -H 127.0.0.1   # serve o build
+```
+
+## Convenções
+
+- Manter o mínimo de código necessário e seguir as convenções modernas do Next.js.
+- Não criar arquivos de configuração, dependências ou abstrações sem necessidade concreta.
+- Instalar dependências com versão exata (`npm install --save-exact`).
+- Não atualizar a versão do Next.js sem confirmação: ela foi escolhida explicitamente.
+- Textos da interface e mensagens de commit em português.
