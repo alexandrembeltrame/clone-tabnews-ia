@@ -18,6 +18,9 @@ npm install                     # instala as dependências
 npm run dev -- -H 127.0.0.1     # desenvolvimento em http://localhost:3000, só nesta máquina
 npm run build                   # build de produção
 npm run start -- -H 127.0.0.1   # serve o build
+npm run lint                    # verifica o código com o ESLint
+npm run format                  # formata os arquivos com o Prettier
+npm run format:check            # verifica a formatação sem alterar arquivos
 ```
 
 ## Convenções
