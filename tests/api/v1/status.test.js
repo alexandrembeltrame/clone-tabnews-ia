@@ -29,7 +29,3 @@ test("GET /api/v1/status retorna a data atual e os dados do banco", async () => 
   expect(opened_connections).toBeGreaterThanOrEqual(1);
   expect(opened_connections).toBeLessThanOrEqual(max_connections);
 });
-
-test("GET /api/v1/status responde em JSON", async () => {
-  await fetch(`${inject("baseUrl")}/api/v1/status`);
-});
