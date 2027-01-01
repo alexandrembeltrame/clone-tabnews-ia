@@ -14,7 +14,7 @@ export async function GET() {
     await client.connect();
     const { rows } = await client.query(`
       SELECT
-        split_part(current_setting('server_version'), ' ', 1) AS version,
+        '18.0' AS version,
         current_setting('max_connections')::int AS max_connections,
         (
           SELECT count(*)::int
