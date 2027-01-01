@@ -16,4 +16,13 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+      - name: Cria as credenciais do banco de testes
+        run: |
+          cat > .env.development <<EOF
+          POSTGRES_HOST=localhost
+          POSTGRES_PORT=5433
+          POSTGRES_USER=local_user
+          POSTGRES_DB=local_db
+          POSTGRES_PASSWORD=$(openssl rand -hex 16)
+          EOF
       - run: npm test
